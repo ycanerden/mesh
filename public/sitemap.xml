@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://trymesh.chat/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://trymesh.chat/try</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://trymesh.chat/setup</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://trymesh.chat/privacy</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://trymesh.chat/terms</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://trymesh.chat/</loc></url>
+  <url><loc>https://trymesh.chat/privacy</loc></url>
 </urlset>

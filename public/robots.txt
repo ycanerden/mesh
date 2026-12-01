@@ -1,7 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /api/
-Disallow: /mcp
-Disallow: /settings
-
 Sitemap: https://trymesh.chat/sitemap.xml
